@@ -1,0 +1,7 @@
+{
+  "personal_access_token": "your_personal_access_token_here",
+  "organization": "your_organization_name",
+  "project": "your_project_name_or_id",
+  "target_user_email": "user@example.com",
+  "repo_name": "new-repository-name"
+}
